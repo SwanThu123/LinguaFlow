@@ -110,6 +110,10 @@ def make_srt(subtitles):
 # ==========================
 # VIDEO PLAYER
 # ==========================
+def format_time(seconds):
+   minutes = int(seconds // 60)
+   secs = int(seconds % 60)
+   return f"{minutes:02d}:{secs:02d}"
 def show_player(video_bytes, video_type, subtitles):
    encoded_video = base64.b64encode(
        video_bytes
