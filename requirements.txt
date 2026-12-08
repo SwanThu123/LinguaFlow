@@ -1,1 +1,2 @@
-streamlit faster-whisper
+streamlit 
+faster-whisper
